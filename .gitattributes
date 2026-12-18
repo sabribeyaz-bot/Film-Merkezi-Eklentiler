@@ -1,1 +1,4 @@
-* -text
+*.txt -text
+*.json -text
+*.js -text
+*.sig -text

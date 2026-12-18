@@ -41,13 +41,13 @@
     },
     {
       "path": "network-policy.txt",
-      "size": 49,
-      "sha256": "39163b84b3edd73617602f92a9c5a4216a0d75090b4eabadb19de3075f606b42"
+      "size": 47,
+      "sha256": "33ae0896096de57f07f54e635fe7f70eb366a074481b0a6d77613197aec32bed"
     },
     {
       "path": "network-policy.signature.txt",
       "size": 344,
-      "sha256": "f9a4f32935c38ca29bc77c2c4a379684780ada5a81d81f831ca0ecadb1a9e7b3"
+      "sha256": "2a8c339b18b10eff8ccb05d15885b0d9cea358b4329eba2544a7f16a5ab208f3"
     }
   ]
 }

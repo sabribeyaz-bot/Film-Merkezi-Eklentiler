@@ -3,7 +3,7 @@
   "id": "film-merkezi-eklentiler",
   "name": "sabribeyaz-bot",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA71iqZ8qhnCHfM8dM9pBL/2pvs+SIEow4Cf5vYIvgIoOv9s9n6Eh/I4NZ6mHSpc/3gvRyA06dI6lLaOmpw6hsUKM9Gjb2o1E9T64kS0fva5J+mTAPFKS4tiFtESHXrBXk6BbydOwLC6vxvaS3ZEbnSIygAAVnG7zlXMfATgpHEywwwUaOcFxLrY/XysTPFMosTEKCfNdJYs2pA69dhfftt4Rz1zozGxR6AwrsBr86HAIDlcsm1D8XdF8kDzbNdwgt4JANXKgoMFBoTzSmrwV5HEWiEwDEXhFHjMp+VtMVXBbkPiqHpYvdN6rVAvUxYkPIa9UbTK4fdFzL9NrxUE6H6wIDAQAB",
-  "revision": 225,
+  "revision": 226,
   "plugins": [
     {
       "id": "p006",
@@ -540,7 +540,7 @@
       "version": "1.0.1",
       "description": "FilmMakinesi / Pilavyer oynatıcı video ve altyazı çözücüsü (pilavyerplay.top izinli).",
       "manifest": "packages/r301/1.0.1/manifest.json",
-      "manifestSha256": "1fe68e855a337c274aa0224cc0dfad19dfdbc0cca60fa2dda846bf5da3b7a2f6",
+      "manifestSha256": "6e0a3910960884e46b095c7f1cab2166c44fd00147a674c97f61a0dfc6f1c000",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -551,7 +551,7 @@
       "version": "1.0.0",
       "description": "FilmMakinesi (filmakinesi.biz) film ve dizi kataloğu.",
       "manifest": "packages/p301/1.0.0/manifest.json",
-      "manifestSha256": "025259906e1161de79e625a01ff724d27fd44a2829431d701f58b76d4c16e2e7",
+      "manifestSha256": "e6c18b6d2a6879ebe7e8dfe57ec3017f70586b84e5594cc0114c24b0099d415a",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -562,7 +562,7 @@
       "version": "1.0.0",
       "description": "FilmDozu ve Vidmoly gömülü video oynatıcı çözücüsü.",
       "manifest": "packages/r302/1.0.0/manifest.json",
-      "manifestSha256": "8b83994a3e46a294e24d07965aceb29870df9ad5ae58e02239e8d979268eabb3",
+      "manifestSha256": "e3009f6a8c8cbb88eb7fb1522b79e118c605b3785ee099c10fb48ac2bedb7115",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -573,7 +573,7 @@
       "version": "1.0.0",
       "description": "FilmDozu (filmdozu.com) HD / Türkçe Dublaj ve Altyazılı film kataloğu.",
       "manifest": "packages/p302/1.0.0/manifest.json",
-      "manifestSha256": "26043f3174d969858e5ce1daa17d60a5b0d55050c9fab56c8ac791843afbbef5",
+      "manifestSha256": "fc9c64855dba00d076c9c0b5ebca7acf919b611841196772ef45f55a24cf579f",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -584,7 +584,7 @@
       "version": "1.0.2",
       "description": "ES5 resolver for DonghuaStream (Dailymotion HLS + TR subtitles & OK.ru 4K/1080p MP4).",
       "manifest": "packages/r303/1.0.2/manifest.json",
-      "manifestSha256": "38f508d49276e7e81c5f9e323d2e6c5d73c2c169121cdde1109dba1bf0a207fb",
+      "manifestSha256": "581b76e0320491e0788e2457d5c8df8c16ff8db4146c18523728fced80b75ed5",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -595,7 +595,7 @@
       "version": "1.0.3",
       "description": "ES5 site plugin for DonghuaStream (Swallowed Star & weekly 4K donghua series).",
       "manifest": "packages/p303/1.0.3/manifest.json",
-      "manifestSha256": "6aa2a36ddc04240ae81b73f59f0928d440c8639f1bbbcf65f44e297f6d870786",
+      "manifestSha256": "780abc5ff1a5493b39b87c949867cf794e5dfdf5c0e42ec11ff6caaf59893d67",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
