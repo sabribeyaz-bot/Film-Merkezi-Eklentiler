@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "964c21a3641c0ce6b5c74a6e9424d2e58297f03948847250752109422d780029",
+      "id": "r401",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "minCoreVersion": "2.1.8",
+  "id": "p401",
+  "name": "Dizibal",
+  "version": "1.0.0",
+  "minAppVersion": "2.0.1",
+  "site": {
+    "id": "p401",
+    "prefix": "p401:",
+    "name": "Dizibal",
+    "base": "https://dizibal.org"
+  },
+  "modules": [
+    "site.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 9167,
+      "sha256": "3a73a7efa588fcdffab70f6a627e8d18c5ad57e029995ade8571e3f2816bda08"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1167,
+      "sha256": "1f7c25c1536872b3197fb336591d5561bdb782cc4a95607b640207f8738e66b3"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 43,
+      "sha256": "ed6fa83424ff65514683a2e5b283ac71d08d93c6a7ccbf6066acc3a4484f8e18"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 344,
+      "sha256": "7962286603b6285ed20343933b91b3ea2943f9d1da450a34cd8118bfaaae81ac"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "resolver",
+  "dependencies": [],
+  "minCoreVersion": "2.1.8",
+  "id": "r401",
+  "name": "R401 (Dizibal Pilavyer)",
+  "version": "1.0.0",
+  "minAppVersion": "2.0.1",
+  "modules": [
+    "resolver.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "resolver.js",
+      "size": 4829,
+      "sha256": "4b8daf948cfc46880c8a15c26f0e5c114fc0d24d021207902bfce4e10dc323a2"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1167,
+      "sha256": "1f7c25c1536872b3197fb336591d5561bdb782cc4a95607b640207f8738e66b3"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 125,
+      "sha256": "0ab0572c34c8cb9413c8a792f577c35b1bd5e22f540786982fd116aaa7ab0636"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 344,
+      "sha256": "7de2c16795adcf4989fb04d0fdd352fd17c1dec061bc87f079651b69c1d666ab"
+    }
+  ]
+}

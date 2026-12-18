@@ -3,7 +3,7 @@
   "id": "film-merkezi-eklentiler",
   "name": "sabribeyaz-bot",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA71iqZ8qhnCHfM8dM9pBL/2pvs+SIEow4Cf5vYIvgIoOv9s9n6Eh/I4NZ6mHSpc/3gvRyA06dI6lLaOmpw6hsUKM9Gjb2o1E9T64kS0fva5J+mTAPFKS4tiFtESHXrBXk6BbydOwLC6vxvaS3ZEbnSIygAAVnG7zlXMfATgpHEywwwUaOcFxLrY/XysTPFMosTEKCfNdJYs2pA69dhfftt4Rz1zozGxR6AwrsBr86HAIDlcsm1D8XdF8kDzbNdwgt4JANXKgoMFBoTzSmrwV5HEWiEwDEXhFHjMp+VtMVXBbkPiqHpYvdN6rVAvUxYkPIa9UbTK4fdFzL9NrxUE6H6wIDAQAB",
-  "revision": 226,
+  "revision": 227,
   "plugins": [
     {
       "id": "p006",
@@ -684,6 +684,28 @@
       "description": "AnimeXin Donghua/Anime katalog ve bolum adaptoru (EN/ID altyazili)",
       "manifest": "packages/p104/1.0.0/manifest.json",
       "manifestSha256": "21c893b1b303421c72bc3ee55d34e44582b7dbed6cf5cbb7fc4f23197c9497f6",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "r401",
+      "type": "resolver",
+      "name": "R401 (Dizibal Pilavyer)",
+      "version": "1.0.0",
+      "description": "Dizibal Pilavyer HLS video cozumleyici",
+      "manifest": "packages/r401/1.0.0/manifest.json",
+      "manifestSha256": "fe655518143f7b1a6f615d17231765da1beeb9adf3b1afb36214b29cde4622e6",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "p401",
+      "type": "site",
+      "name": "Dizibal",
+      "version": "1.0.0",
+      "description": "Dizibal film, dizi ve anime katalog adaptoru",
+      "manifest": "packages/p401/1.0.0/manifest.json",
+      "manifestSha256": "136245b63aef7eb9fcec60f88d32f439abb746c5ccccf9fc0e981c553422581f",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     }
