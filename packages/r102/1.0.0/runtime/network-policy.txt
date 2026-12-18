@@ -1,0 +1,4 @@
+FILM-MERKEZI-ORIGINS-1
+https://www.kanald.com.tr
+https://kanaldvod.duhnet.tv
+https://*.duhnet.tv

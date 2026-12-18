@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "resolver",
+  "dependencies": [],
+  "minCoreVersion": "2.1.8",
+  "id": "r103",
+  "name": "R103 (ATV)",
+  "version": "1.0.0",
+  "minAppVersion": "2.0.1",
+  "modules": [
+    "resolver.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "resolver.js",
+      "size": 2282,
+      "sha256": "9bacc0bb86a2a7c5c3f5eb6603284ca7cadc06f2a5c6d9380dcbf4fdabb16418"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 66,
+      "sha256": "6052a8d256508ea28e83856f57bc0db17e50254329c440f4d1c453596847c93e"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 344,
+      "sha256": "f2ecb639ff9fc67be4395cb6649d061d556f1fb6e59bf7dbd40b4400f2ebba47"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "964c21a3641c0ce6b5c74a6e9424d2e58297f03948847250752109422d780029",
+      "id": "r104",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "minCoreVersion": "2.1.8",
+  "id": "p104",
+  "name": "AnimeXin",
+  "version": "1.0.0",
+  "minAppVersion": "2.0.1",
+  "modules": [
+    "site.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 8192,
+      "sha256": "eaf3f134cd4085e9addd15780797eaea5c67aeff173301434ebb16f54af6527c"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 44,
+      "sha256": "6e1d16cd4a94ae54fe6537a22ac3242256ece8cde5a76932522f54ab26075673"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 344,
+      "sha256": "5f4bb7757aad4d9c6b80d843cdbd94a3a9cab9ead4a5f3f3118c099c67f7b695"
+    }
+  ],
+  "site": {
+    "id": "p104",
+    "name": "AnimeXin",
+    "prefix": "p104:",
+    "base": "https://animexin.dev"
+  }
+}

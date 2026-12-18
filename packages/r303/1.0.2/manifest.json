@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "resolver",
+  "dependencies": [],
+  "minCoreVersion": "2.1.8",
+  "id": "r303",
+  "name": "DonghuaStream Player",
+  "version": "1.0.2",
+  "minAppVersion": "2.0.1",
+  "modules": [
+    "resolver.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "resolver.js",
+      "size": 8335,
+      "sha256": "1b7eefdf4f98b51b12927bd7fdee941916788257d9e9f4b1dd65a1d2c36a42f3"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1167,
+      "sha256": "1f7c25c1536872b3197fb336591d5561bdb782cc4a95607b640207f8738e66b3"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 231,
+      "sha256": "1863dbf4fb7f433925765daa4c88b49ac95000dae9d5c28cf2373ea5e4c1877b"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 344,
+      "sha256": "fcbc8d30b6e2531d8aec54c1262cd27857cb8b53ac8b0ddb5807a8583bf9c339"
+    }
+  ]
+}

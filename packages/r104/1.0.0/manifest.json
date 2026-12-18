@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "resolver",
+  "dependencies": [],
+  "minCoreVersion": "2.1.8",
+  "id": "r104",
+  "name": "R104 (AnimeXin)",
+  "version": "1.0.0",
+  "minAppVersion": "2.0.1",
+  "modules": [
+    "resolver.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "resolver.js",
+      "size": 4241,
+      "sha256": "582852a482205dafdd920a03e60d9b1cb70b3d7b22e9d543ddcf68c38e8128e3"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 98,
+      "sha256": "4a1ebf07415c344c5495034bcb8dda3608b289560798cfc720dddc4b33ecbd25"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 344,
+      "sha256": "b6de2de09937c45254e571fe7a35381382457337aca0592fd2d5e917f5d1700d"
+    }
+  ]
+}

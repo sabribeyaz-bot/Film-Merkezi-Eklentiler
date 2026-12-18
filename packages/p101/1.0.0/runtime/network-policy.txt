@@ -1,0 +1,4 @@
+FILM-MERKEZI-ORIGINS-1
+https://www.showtv.com.tr
+https://mo.ciner.com.tr
+https://*.ciner.com.tr

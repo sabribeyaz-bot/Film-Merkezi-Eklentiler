@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "resolver",
+  "dependencies": [],
+  "minCoreVersion": "2.1.8",
+  "id": "r101",
+  "name": "R101 (Show TV)",
+  "version": "1.0.0",
+  "minAppVersion": "2.0.1",
+  "modules": [
+    "resolver.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "resolver.js",
+      "size": 3819,
+      "sha256": "49485577716781b0f75c0fd6f94522c7acda00a68aec9040d7ce01013c72d2c8"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 99,
+      "sha256": "caa0b6de3b7ba6f74160a0ccf9a33cb96f555b16a29b5ff77a9bae6f848b8a9d"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 344,
+      "sha256": "06474193fd787c6e3738749dabf3c5e351d0df9d612905bd9dc9b1cadec4b469"
+    }
+  ]
+}

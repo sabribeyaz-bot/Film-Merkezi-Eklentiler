@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "964c21a3641c0ce6b5c74a6e9424d2e58297f03948847250752109422d780029",
+      "id": "r101",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "minCoreVersion": "2.1.8",
+  "id": "p101",
+  "name": "Show TV",
+  "version": "1.0.0",
+  "minAppVersion": "2.0.1",
+  "modules": [
+    "site.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 7474,
+      "sha256": "0e3f7544ac8046710a34829431fb80f3c8ccd541f9333b18a8de5f61953a95ec"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 96,
+      "sha256": "2d5913d392c92b1e938cdf50008df3208900b6ddd3b93b752e7fbc92a352b28d"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 344,
+      "sha256": "b6cfbc7003ea4de3c78db6fd7309cae26f01326e36ff9505858d5520fd939e74"
+    }
+  ],
+  "site": {
+    "id": "p101",
+    "name": "Show TV",
+    "prefix": "p101:",
+    "base": "https://www.showtv.com.tr"
+  }
+}

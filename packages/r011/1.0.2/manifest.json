@@ -33,8 +33,8 @@
     },
     {
       "path": "network-policy.signature.txt",
-      "size": 345,
-      "sha256": "edf7450c16f11cbfeeac4bb161388574630555f3cc4457bd91287e32aee64973"
+      "size": 344,
+      "sha256": "bdd4deb555ac9f0d530c85e3aef75401fb3750477f450da725545bd5d9ca55c3"
     }
   ]
 }

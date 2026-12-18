@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "resolver",
+  "dependencies": [],
+  "minCoreVersion": "2.1.8",
+  "id": "r301",
+  "name": "R301 (Pilavyer)",
+  "version": "1.0.1",
+  "minAppVersion": "2.0.1",
+  "modules": [
+    "resolver.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "resolver.js",
+      "size": 4364,
+      "sha256": "e54da2ea070f557bcdf41b52d51861538148db5ae756cc7a4477435c5672f167"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1167,
+      "sha256": "1f7c25c1536872b3197fb336591d5561bdb782cc4a95607b640207f8738e66b3"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 172,
+      "sha256": "1c00b2dfb6c5261b7630fa424a2617bd6967146b72d5ae16b22abb1ccd6e3fa5"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 344,
+      "sha256": "520148443507a1b71cc2ab4b7d5fe228f6580f172a78411b879723eb820d7a9f"
+    }
+  ]
+}

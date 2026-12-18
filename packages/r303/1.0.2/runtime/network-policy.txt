@@ -1,0 +1,10 @@
+FILM-MERKEZI-ORIGINS-1
+https://donghuastream.org
+https://animexin.dev
+https://www.dailymotion.com
+https://geo.dailymotion.com
+https://*.dailymotion.com
+https://*.dmcdn.net
+https://ok.ru
+https://*.ok.ru
+https://*.okcdn.ru

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "964c21a3641c0ce6b5c74a6e9424d2e58297f03948847250752109422d780029",
+      "id": "r103",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "minCoreVersion": "2.1.8",
+  "id": "p103",
+  "name": "ATV",
+  "version": "1.0.0",
+  "minAppVersion": "2.0.1",
+  "modules": [
+    "site.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 6917,
+      "sha256": "7bf5a82a542b0bb92292c669990f947b153d50700c8ebd2bd9f1b072f8337bc9"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 101,
+      "sha256": "292f0b309bce38bf4e244a05c271e99e5a6ed557ff56113604d011a40c2f2855"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 344,
+      "sha256": "61e4e179c68dc525d62bb41a6df2c94a6aaf100b6ed2379c11df8f7dbdbf186f"
+    }
+  ],
+  "site": {
+    "id": "p103",
+    "name": "ATV",
+    "prefix": "p103:",
+    "base": "https://www.atv.com.tr"
+  }
+}
