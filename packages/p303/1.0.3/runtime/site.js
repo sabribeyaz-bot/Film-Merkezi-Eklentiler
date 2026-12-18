@@ -148,12 +148,14 @@
         var epNum = localM ? Number(localM[1]) : globalM ? Number(globalM[1]) : episodes.length + 1;
         if (seasonNum === 4 && epNum === 86 && /episode-1-86/i.test(epUrl)) epNum = 1;
         var globalTag = globalM && Number(globalM[1]) !== epNum ? ' [Genel ' + globalM[1] + ']' : '';
+        var previewTag = /\bpreview\b/i.test(numTxt) ? ' · Ön İzleme' : '';
         seenEp[epUrl] = true;
         episodes.push({
           contentId: site.prefix + slugFromUrl(epUrl),
           siteId: site.id,
+          providerId: site.id,
           type: 'episode',
-          title: 'Bölüm ' + epNum + globalTag + (dateTxt ? ' (' + dateTxt + ')' : ''),
+          title: 'Bölüm ' + epNum + globalTag + previewTag + (dateTxt ? ' (' + dateTxt + ')' : ''),
           pageUrl: epUrl,
           episode: {
             seriesId: card.contentId,

@@ -3,7 +3,7 @@
   "id": "film-merkezi-eklentiler",
   "name": "sabribeyaz-bot",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA71iqZ8qhnCHfM8dM9pBL/2pvs+SIEow4Cf5vYIvgIoOv9s9n6Eh/I4NZ6mHSpc/3gvRyA06dI6lLaOmpw6hsUKM9Gjb2o1E9T64kS0fva5J+mTAPFKS4tiFtESHXrBXk6BbydOwLC6vxvaS3ZEbnSIygAAVnG7zlXMfATgpHEywwwUaOcFxLrY/XysTPFMosTEKCfNdJYs2pA69dhfftt4Rz1zozGxR6AwrsBr86HAIDlcsm1D8XdF8kDzbNdwgt4JANXKgoMFBoTzSmrwV5HEWiEwDEXhFHjMp+VtMVXBbkPiqHpYvdN6rVAvUxYkPIa9UbTK4fdFzL9NrxUE6H6wIDAQAB",
-  "revision": 227,
+  "revision": 228,
   "plugins": [
     {
       "id": "p006",
@@ -595,7 +595,7 @@
       "version": "1.0.3",
       "description": "ES5 site plugin for DonghuaStream (Swallowed Star & weekly 4K donghua series).",
       "manifest": "packages/p303/1.0.3/manifest.json",
-      "manifestSha256": "780abc5ff1a5493b39b87c949867cf794e5dfdf5c0e42ec11ff6caaf59893d67",
+      "manifestSha256": "8b318b010b14bc6cd533a394a783c08891a91d5e6b2802ccda9c2c2a76c695de",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
