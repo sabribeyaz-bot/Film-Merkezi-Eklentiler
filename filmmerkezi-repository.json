@@ -3,7 +3,7 @@
   "id": "film-merkezi-eklentiler",
   "name": "sabribeyaz-bot",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA71iqZ8qhnCHfM8dM9pBL/2pvs+SIEow4Cf5vYIvgIoOv9s9n6Eh/I4NZ6mHSpc/3gvRyA06dI6lLaOmpw6hsUKM9Gjb2o1E9T64kS0fva5J+mTAPFKS4tiFtESHXrBXk6BbydOwLC6vxvaS3ZEbnSIygAAVnG7zlXMfATgpHEywwwUaOcFxLrY/XysTPFMosTEKCfNdJYs2pA69dhfftt4Rz1zozGxR6AwrsBr86HAIDlcsm1D8XdF8kDzbNdwgt4JANXKgoMFBoTzSmrwV5HEWiEwDEXhFHjMp+VtMVXBbkPiqHpYvdN6rVAvUxYkPIa9UbTK4fdFzL9NrxUE6H6wIDAQAB",
-  "revision": 229,
+  "revision": 230,
   "plugins": [
     {
       "id": "p006",
@@ -537,10 +537,10 @@
       "id": "r301",
       "type": "resolver",
       "name": "R301 (Pilavyer)",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "FilmMakinesi / Pilavyer oynatıcı video ve altyazı çözücüsü (pilavyerplay.top izinli).",
-      "manifest": "packages/r301/1.0.1/manifest.json",
-      "manifestSha256": "6e0a3910960884e46b095c7f1cab2166c44fd00147a674c97f61a0dfc6f1c000",
+      "manifest": "packages/r301/1.0.2/manifest.json",
+      "manifestSha256": "11b59c5b2807cffb58ccc8e16c97d4d3f059abc65e16d635707009c5e77364eb",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
