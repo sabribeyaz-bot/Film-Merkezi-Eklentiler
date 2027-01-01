@@ -3,7 +3,7 @@
   "id": "film-merkezi-eklentiler",
   "name": "sabribeyaz-bot",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAv5yICNXSla8Xs2rNrUECoZVOkLQd8hQIHxXojsaUXnSv1SPE4yqybJnEIMLIAN+fzW2YSLVFb21MFHKdJRSGaaea1FqNknarNMhu7iyE6LwfMOLKUzcutjLzwp6EmLbsr8qerqEnotH/ZDoj5trK+OjUB1TeI+wN78h3jB0TkQrG+DW9OQVUieOrRku9OGA8vDJ98HIlXRxkT1DpndSP01aqZ2rmrsqAlWKTCD6cW1fQ5GaRZpeg4609K+2DzrO9t0avD6iyw850GOW9H6utsIYo/gvzH9zSDuH02RJuon1GY/HI89Tqn/+TDYUNqBDZJ3229DN3JoW1kQ5PHv96zQIDAQAB",
-  "revision": 232,
+  "revision": 233,
   "plugins": [
     {
       "id": "p006",
@@ -394,10 +394,10 @@
       "id": "r020",
       "type": "resolver",
       "name": "R020",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "Playback source resolver",
-      "manifest": "packages/r020/1.0.3/manifest.json",
-      "manifestSha256": "5d8c2ab13d81a252e2fb423db68facfcfd1258e94794f26aa1bf327206b5e539",
+      "manifest": "packages/r020/1.0.4/manifest.json",
+      "manifestSha256": "ccc15e165939e6241eedab7cd25f16408090e942675cb43955555fd55431ba42",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.15"
     },
