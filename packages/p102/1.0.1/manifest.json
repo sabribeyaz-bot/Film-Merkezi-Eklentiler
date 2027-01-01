@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "581a978d373ca54be2d2d32d2bb40f8f3cf7bc61c0774871ce6d70bddf200b5a",
+      "id": "r102",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "minCoreVersion": "2.1.8",
+  "id": "p102",
+  "name": "Kanal D",
+  "version": "1.0.1",
+  "minAppVersion": "2.0.1",
+  "modules": [
+    "site.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 7602,
+      "sha256": "b48afa79fac075e8b61ffb2089fa19f454ece6dcfade3d342fca8aa85000acad"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 77,
+      "sha256": "17851e7b92ddc5e31b3bc379e1f9b203824ff3cbd7597e13e8bd2bb8d48815bb"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "9d62062767067713c41f20f057acb25c4aaf54aefb49a93bf7b8cca2f3b94104"
+    }
+  ],
+  "site": {
+    "id": "p102",
+    "name": "Kanal D",
+    "prefix": "p102:",
+    "base": "https://www.kanald.com.tr"
+  }
+}

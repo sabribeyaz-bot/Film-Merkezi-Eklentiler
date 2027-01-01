@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "581a978d373ca54be2d2d32d2bb40f8f3cf7bc61c0774871ce6d70bddf200b5a",
+      "id": "r022",
+      "minVersion": "1.0.2",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "minCoreVersion": "2.1.15",
+  "id": "p022",
+  "name": "P022",
+  "version": "1.0.3",
+  "minAppVersion": "2.0.3",
+  "site": {
+    "id": "p022",
+    "name": "P022",
+    "prefix": "p022:",
+    "base": "https://dizipalorjinal38.com"
+  },
+  "modules": [
+    "site.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 11243,
+      "sha256": "20c6ed34abf8bead7c9b43ed398559f22ece147654fccb185232d3ac1b062703"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 52,
+      "sha256": "ace506925891e0009767dc9fe5ed36fa3ec8d2660700bb937a7086374b2db0aa"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "d858e04212b1f01996afbae53245eba79c7d640cf9168d041e38323766bcf26b"
+    }
+  ]
+}

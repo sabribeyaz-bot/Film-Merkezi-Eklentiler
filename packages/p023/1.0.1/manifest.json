@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "581a978d373ca54be2d2d32d2bb40f8f3cf7bc61c0774871ce6d70bddf200b5a",
+      "id": "r023",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "minCoreVersion": "2.1.15",
+  "id": "p023",
+  "name": "P023",
+  "version": "1.0.1",
+  "minAppVersion": "2.0.3",
+  "site": {
+    "id": "p023",
+    "name": "P023",
+    "prefix": "p023:",
+    "base": "https://dizi93.life"
+  },
+  "modules": [
+    "site.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 12878,
+      "sha256": "6dff41e34c162755d26feb7bcee250cac2f476c3df1546939d7f40631edebd77"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 43,
+      "sha256": "e52c8a288751ecfd3236d3f15454e6faaf7fda48085a745fff443870b41b0b27"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "03fd12f26313aad6b9e8d56c3eed2c2eb13510b91fdd861d22f9c83a29114bc3"
+    }
+  ]
+}

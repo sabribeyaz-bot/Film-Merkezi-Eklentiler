@@ -4,7 +4,7 @@
   "type": "site",
   "dependencies": [
     {
-      "publisher": "964c21a3641c0ce6b5c74a6e9424d2e58297f03948847250752109422d780029",
+      "publisher": "581a978d373ca54be2d2d32d2bb40f8f3cf7bc61c0774871ce6d70bddf200b5a",
       "id": "r025",
       "minVersion": "1.0.0",
       "maxVersion": "2.0.0"
@@ -46,8 +46,8 @@
     },
     {
       "path": "network-policy.signature.txt",
-      "size": 344,
-      "sha256": "098782aa9910cfa9f208b8bcbd3c539d5c3731016a4084db1f48a4413de2dc48"
+      "size": 345,
+      "sha256": "3fdbde9af56bfee875303881aaabe6d8c6578c512bf96c00cc11eec5e161d861"
     }
   ]
 }

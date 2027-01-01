@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "581a978d373ca54be2d2d32d2bb40f8f3cf7bc61c0774871ce6d70bddf200b5a",
+      "id": "r004",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "minCoreVersion": "2.1.8",
+  "id": "p004",
+  "name": "P004",
+  "version": "1.0.5",
+  "minAppVersion": "2.0.1",
+  "site": {
+    "id": "p004",
+    "prefix": "p004:",
+    "name": "P004",
+    "base": "https://4kfilmizle.top"
+  },
+  "modules": [
+    "site.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 19154,
+      "sha256": "9f921b5806e6d60d976cdce95ac18aa9381af5ec6844f4e7fcdfd6d87f22df63"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 46,
+      "sha256": "629d40be50bd02793da1347798a9a176ff9d2f8bd0bff30b066997eab2d1e414"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "fb0c2eee3bb702a2de797dac0fa43d7b670895feacbc940125413d4a5d19d655"
+    }
+  ]
+}

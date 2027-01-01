@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "id": "film-merkezi-eklentiler",
   "name": "sabribeyaz-bot",
-  "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA71iqZ8qhnCHfM8dM9pBL/2pvs+SIEow4Cf5vYIvgIoOv9s9n6Eh/I4NZ6mHSpc/3gvRyA06dI6lLaOmpw6hsUKM9Gjb2o1E9T64kS0fva5J+mTAPFKS4tiFtESHXrBXk6BbydOwLC6vxvaS3ZEbnSIygAAVnG7zlXMfATgpHEywwwUaOcFxLrY/XysTPFMosTEKCfNdJYs2pA69dhfftt4Rz1zozGxR6AwrsBr86HAIDlcsm1D8XdF8kDzbNdwgt4JANXKgoMFBoTzSmrwV5HEWiEwDEXhFHjMp+VtMVXBbkPiqHpYvdN6rVAvUxYkPIa9UbTK4fdFzL9NrxUE6H6wIDAQAB",
-  "revision": 230,
+  "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAv5yICNXSla8Xs2rNrUECoZVOkLQd8hQIHxXojsaUXnSv1SPE4yqybJnEIMLIAN+fzW2YSLVFb21MFHKdJRSGaaea1FqNknarNMhu7iyE6LwfMOLKUzcutjLzwp6EmLbsr8qerqEnotH/ZDoj5trK+OjUB1TeI+wN78h3jB0TkQrG+DW9OQVUieOrRku9OGA8vDJ98HIlXRxkT1DpndSP01aqZ2rmrsqAlWKTCD6cW1fQ5GaRZpeg4609K+2DzrO9t0avD6iyw850GOW9H6utsIYo/gvzH9zSDuH02RJuon1GY/HI89Tqn/+TDYUNqBDZJ3229DN3JoW1kQ5PHv96zQIDAQAB",
+  "revision": 231,
   "plugins": [
     {
       "id": "p006",
@@ -12,7 +12,7 @@
       "version": "1.0.0",
       "description": "Series catalog, seasons and episode adapter",
       "manifest": "packages/p006/1.0.0/manifest.json",
-      "manifestSha256": "594dde74fb57e21f8fb175c216255fbb3e0046dc3f707ef28c436733ced416f0",
+      "manifestSha256": "845fd9916728d1d852648a0630566b186b3a81ee039f2cd50f786fa01f4e0ef5",
       "minAppVersion": "2.0.0",
       "minCoreVersion": "2.0.0"
     },
@@ -23,7 +23,7 @@
       "version": "2.0.2",
       "description": "P002 public catalog adapter",
       "manifest": "packages/p002/2.0.2/manifest.json",
-      "manifestSha256": "2dbf736e7a41a1d331cd47129f3c1cf0762540732085b177edb6ada51a008045",
+      "manifestSha256": "16a73508819df97c2e005cd14be0192de8300e64cae3e98b8a60aec6ccbd83b3",
       "minAppVersion": "2.0.0",
       "minCoreVersion": "2.1.4"
     },
@@ -34,7 +34,7 @@
       "version": "1.0.2",
       "description": "Series catalog, search, seasons and episodes",
       "manifest": "packages/p007/1.0.2/manifest.json",
-      "manifestSha256": "cec2443dff4662981af6fb22bdcfc867011b61e057924e72924546d61b2f835c",
+      "manifestSha256": "afc11a296862baa8ef4af8a4cf67354dc90782764d1823ea0bbe9f86d9248c8a",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -45,7 +45,7 @@
       "version": "1.0.1",
       "description": "Series catalog, search and actual ordered episodes",
       "manifest": "packages/p012/1.0.1/manifest.json",
-      "manifestSha256": "a90c9bf718b801df7542faed49b98fd5566b4de50080e36e32dda464ea3dd2cf",
+      "manifestSha256": "f07d5fe6ee9c277d395fec3e948310e19594e337b52377adefc1b0709e2a0a44",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -56,7 +56,7 @@
       "version": "1.0.6",
       "description": "Active player metadata, HLS, audio and subtitle adapter",
       "manifest": "packages/r007/1.0.6/manifest.json",
-      "manifestSha256": "fbad948ee57ff046630a364c02071dc7fd861430cb5a687ceae699a7b3ebc005",
+      "manifestSha256": "6c64b7a377e6b2c892241bee50a787218935df5c8ac55f59eb9cace7b7980b41",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.15"
     },
@@ -67,7 +67,7 @@
       "version": "1.0.1",
       "description": "Film catalog adapter",
       "manifest": "packages/p011/1.0.1/manifest.json",
-      "manifestSha256": "38ffd2830b479fc676dab26df149e03dcfa31bac8b78fbd53ee68b3b33fef645",
+      "manifestSha256": "4d24076207e1106b8ad2adbab2e15ffc1578b3705bdd79f8803d7c2d74794982",
       "minAppVersion": "2.0.2",
       "minCoreVersion": "2.1.10"
     },
@@ -78,7 +78,7 @@
       "version": "1.0.2",
       "description": "Package-owned media and subtitle adapter",
       "manifest": "packages/r011/1.0.2/manifest.json",
-      "manifestSha256": "c7ad2cf239ccc98fe4a170f1661190bb8f509f3db88b409f352b0922fcb83900",
+      "manifestSha256": "0b7fe8e551030e45bc349995599919eaaccb5c2d212c7e1ed626b63a379ed8ba",
       "minAppVersion": "2.0.2",
       "minCoreVersion": "2.1.10"
     },
@@ -89,7 +89,7 @@
       "version": "1.0.0",
       "description": "Movie catalog, search, filters and details",
       "manifest": "packages/p015/1.0.0/manifest.json",
-      "manifestSha256": "54f5d108953f84c0ed0ba42be3ef2f5f350be73c5e705ce07a017c4c39f28b21",
+      "manifestSha256": "f89f90a3bc3e8e765c8be2dad863031201bd45a90292ef6f69e6e77719e417d0",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -100,7 +100,7 @@
       "version": "1.0.0",
       "description": "Official film and episode player",
       "manifest": "packages/r017/1.0.0/manifest.json",
-      "manifestSha256": "d623f6978c088f59610feaecbc908760a145ca1bcb503d7034ab2ea642c42df2",
+      "manifestSha256": "0482e2e25e70b6c0368205f58e0f4629f2153869c35ebf746f85890aa7f3976f",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.15"
     },
@@ -111,7 +111,7 @@
       "version": "1.0.1",
       "description": "Catalog, search, seasons and anime lists",
       "manifest": "packages/p008/1.0.1/manifest.json",
-      "manifestSha256": "3062daff4aa6302f7e59fb6d5cc92358fff739bc25da898e7dd6a1335bc9fd76",
+      "manifestSha256": "4c2a09035e6ab15932416e0958d2ac76ca55d5bb1d6426c5be2ded66d4476396",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -122,7 +122,7 @@
       "version": "1.0.1",
       "description": "Movie catalog, search, filters and details",
       "manifest": "packages/p016/1.0.1/manifest.json",
-      "manifestSha256": "e17dcdebc2fc3d0331220f48d82db1627aa82da21f72a527804eff94020399fb",
+      "manifestSha256": "d906076662e9f9a08e9878fc1ff594f94152c7cc9b1d416c686b8e253aeac931",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -133,7 +133,7 @@
       "version": "1.0.1",
       "description": "Official film and series catalog with seasons and episodes",
       "manifest": "packages/p017/1.0.1/manifest.json",
-      "manifestSha256": "55015b15bd82b21a34e06c8e1c8a6a90969f728743422ef580684652543f7678",
+      "manifestSha256": "c52cca9f3b300c7156f5fb071b1dffc78545a80a5e1a672cb6291d2b97c518ad",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.15"
     },
@@ -144,7 +144,7 @@
       "version": "1.0.1",
       "description": "Film and series catalog with source-backed seasons",
       "manifest": "packages/p018/1.0.1/manifest.json",
-      "manifestSha256": "2aac1f1f77ac4f11d7be3542ae063b1c9f1af372be26794335308b7850f6a252",
+      "manifestSha256": "97b27cda7d6b26ec58a056bd50192477de5199bbe9ca304c4544b8bf35fedfb1",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.10"
     },
@@ -155,7 +155,7 @@
       "version": "1.0.0",
       "description": "Catalog, search and episode lists",
       "manifest": "packages/p020/1.0.0/manifest.json",
-      "manifestSha256": "39d56513bdded8685273a54ea0766c333bdaa682e85f8e59766f37532026ca5d",
+      "manifestSha256": "17d1ec96b401a172e7dd9df6ed0cad3091c642021887aa998f2cd34f60f65452",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.10"
     },
@@ -163,10 +163,10 @@
       "id": "p013",
       "type": "site",
       "name": "P013",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "Catalog, search, genuine detail and episodes",
-      "manifest": "packages/p013/1.0.3/manifest.json",
-      "manifestSha256": "30ad95ab3f3beb854b550bce644551fd03ac6b752978919cb4d83265c58f8c9e",
+      "manifest": "packages/p013/1.0.4/manifest.json",
+      "manifestSha256": "a5829c4ffa937b99b8de6db0dca9ae9a26cd10ae015c23c0b0034f9e41cae0d3",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -177,7 +177,7 @@
       "version": "1.0.2",
       "description": "Film and series catalog, search and episodes",
       "manifest": "packages/p019/1.0.2/manifest.json",
-      "manifestSha256": "f39b3ccb0718571d7d6ebc3c419039a5e5bcf9ab0cca222848da7cf719e12f64",
+      "manifestSha256": "11cf3d1ff423f5406edd63c2f43cffd86d4acfb42a5a06294e49c2243b96fd1b",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.10"
     },
@@ -188,7 +188,7 @@
       "version": "1.0.1",
       "description": "Catalog, search and episode lists",
       "manifest": "packages/p021/1.0.1/manifest.json",
-      "manifestSha256": "65adc293c276d799e729d461e06007c900a281e94c3c51a8a371ca37d72a50a3",
+      "manifestSha256": "dcbec645bffbb8ac7c1a23c96ee03a781d420ebd8d4756437ae506b89d06ea9e",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.15"
     },
@@ -196,10 +196,10 @@
       "id": "r023",
       "type": "resolver",
       "name": "R023",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "UXPlayer HLS source resolver",
-      "manifest": "packages/r023/1.0.0/manifest.json",
-      "manifestSha256": "83600c721219b425f49526e3200c5ab4c08a2f3d04e0ae886a4221bec0d0374c",
+      "manifest": "packages/r023/1.0.1/manifest.json",
+      "manifestSha256": "0d0fa022b6eac6344a7b184c7daf191d8cf6a1c0cbda115074e85ea0f53dee27",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.15"
     },
@@ -207,10 +207,10 @@
       "id": "p023",
       "type": "site",
       "name": "P023",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Catalog, search, seasons and episodes",
-      "manifest": "packages/p023/1.0.0/manifest.json",
-      "manifestSha256": "3ce48fdba86b2b9002696c2178946d4bede5443effc2841c28b15cdc91655541",
+      "manifest": "packages/p023/1.0.1/manifest.json",
+      "manifestSha256": "1f6bf3e33c51355799394c4116a33fcde9f6d789ce0df1781440da038715ea40",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.15"
     },
@@ -221,7 +221,7 @@
       "version": "1.0.0",
       "description": "Broadcaster series directory and full episode archive",
       "manifest": "packages/p024/1.0.0/manifest.json",
-      "manifestSha256": "21baaf885f73fd16f3de30f3e6687a07bb6f0012d214b90710b8b1d4ac801fa1",
+      "manifestSha256": "e0943caa5cd7d9e438f64eb769b2e5a75c2f6ec9b5fb219a802f9f5b7b350520",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.15"
     },
@@ -232,7 +232,7 @@
       "version": "1.0.0",
       "description": "Public club full-video source resolver",
       "manifest": "packages/r025/1.0.0/manifest.json",
-      "manifestSha256": "fd6f9fd41240b927cca1bb965e2ab0a99d7a7574bb85df393e5d0b4135af2e6b",
+      "manifestSha256": "e8862a158b6157f30e1c756bcfbeb3508b406b4fa8fc5fc2682e9e9dddb89a26",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.15"
     },
@@ -243,7 +243,7 @@
       "version": "1.0.0",
       "description": "Public club film and series catalog",
       "manifest": "packages/p025/1.0.0/manifest.json",
-      "manifestSha256": "01ed9ff213a74bd4668545fd0b01a96569924bdfb11334693c2af8d058eba00a",
+      "manifestSha256": "198e0250963efb32865241f90ae1a5d1f313773693a82aedc65be8faee838caf",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.15"
     },
@@ -254,7 +254,7 @@
       "version": "1.0.3",
       "description": "Catalog, search, genuine detail and episodes",
       "manifest": "packages/p014/1.0.3/manifest.json",
-      "manifestSha256": "bc5fd9dbffc7c47dc772769e0f1f92b1e62b7d04f87e898e4f62701e4a92ab3e",
+      "manifestSha256": "facc36f053a9e19ebb34104788e1ab8542163fe4b804b9153e8f24b948039d81",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -265,7 +265,7 @@
       "version": "1.0.4",
       "description": "Package-scoped active media adapter",
       "manifest": "packages/r014/1.0.4/manifest.json",
-      "manifestSha256": "788d66c97ea819d00152ba1851d1be15957f39bdc68a74e0f6bdce190dfebd3e",
+      "manifestSha256": "abecd090685986ae0e49e7e48b224ae13bdbf468f4e1ec9dee0b6ca8953876b9",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -276,7 +276,7 @@
       "version": "1.0.3",
       "description": "Film HLS proxy and series PlayerJS adapter",
       "manifest": "packages/r018/1.0.3/manifest.json",
-      "manifestSha256": "91d059fa8b74190bee3cd4fed1e22351a3eb539a324bea310dc8948db690b616",
+      "manifestSha256": "3d26009c0d2b93709f7699e82221a8a5e7d4b7ce2678ee65e0c0c7526fadc1aa",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.23"
     },
@@ -287,7 +287,7 @@
       "version": "1.0.1",
       "description": "Broadcaster-selected Dailymotion source resolver",
       "manifest": "packages/r024/1.0.1/manifest.json",
-      "manifestSha256": "4c9c98857d900df2a8f241b49a80eb85dad50efe0784037402e47b3fc6499acf",
+      "manifestSha256": "a4359aa8bb46ad24f3a06fc98fcfd196c90bd37a478335e307648c97c9d65fc8",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.23"
     },
@@ -298,7 +298,7 @@
       "version": "1.0.8",
       "description": "Public watch-asset resolver for P002",
       "manifest": "packages/r002/1.0.8/manifest.json",
-      "manifestSha256": "436658dea7931e920c451f508943c43d1a4c5b8c8e4110a138c8596f34599042",
+      "manifestSha256": "a028bb4804fb2b1564eaf614d05d1391550f05b2a3ca68790c98e70bd6604f9e",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.15"
     },
@@ -309,7 +309,7 @@
       "version": "1.0.5",
       "description": "Multiple media sources and language alternatives for P006",
       "manifest": "packages/r006/1.0.5/manifest.json",
-      "manifestSha256": "c4464b78365feb486341dda03c04bb658556d91d32e6d2cd537d22ad5e2bf9f4",
+      "manifestSha256": "2dede9af8815f80e15760f087b4f2a0c06be80f8a2dea988115046e16c39d6c8",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.15"
     },
@@ -320,7 +320,7 @@
       "version": "1.0.5",
       "description": "Active player and HLS media adapter",
       "manifest": "packages/r008/1.0.5/manifest.json",
-      "manifestSha256": "3a2afaa2866214a99cb1416b0cbba9c37ffb5adc1f6f993e6909a9fec9b252e4",
+      "manifestSha256": "29bb8ebda10dbdf15a3d74992a3fefc8d01d194a32d6df8d43b549c004141684",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.10"
     },
@@ -331,7 +331,7 @@
       "version": "1.0.3",
       "description": "Active player data and HLS media adapter",
       "manifest": "packages/r009/1.0.3/manifest.json",
-      "manifestSha256": "d1c0d843bce77dc7e57b8214567038649dd39c3f2511fd2ecb9939adeb891931",
+      "manifestSha256": "7c26687f01d593cc5b52ae0998360a27578049a9728a23add0c04e375776886d",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.15"
     },
@@ -342,7 +342,7 @@
       "version": "1.0.4",
       "description": "Active JW HLS and session-scoped fragmented MP4 adapter",
       "manifest": "packages/r012/1.0.4/manifest.json",
-      "manifestSha256": "9e0b98113447772bde303f8a19c308ef46bb1655fcc66aa69f5367d07e5a8620",
+      "manifestSha256": "d263f6c5a527e3930133e35b441cdb1e5e5fefc79e144b7e7a6484dedd7e3106",
       "minAppVersion": "2.0.2",
       "minCoreVersion": "2.1.10"
     },
@@ -350,10 +350,10 @@
       "id": "r013",
       "type": "resolver",
       "name": "R013",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "description": "Package-scoped active media adapter",
-      "manifest": "packages/r013/1.0.5/manifest.json",
-      "manifestSha256": "776e17a2d817ae163ea73b458e621a2e5b7e2af935a9004a6313fac1c71334e2",
+      "manifest": "packages/r013/1.0.6/manifest.json",
+      "manifestSha256": "d5915963545fd19fc25f6f80f5972f5a75c0cacb0b25afc19bda609af0044a86",
       "minAppVersion": "2.0.2",
       "minCoreVersion": "2.1.10"
     },
@@ -364,7 +364,7 @@
       "version": "1.0.2",
       "description": "Film source menu, embed and media adapters",
       "manifest": "packages/r015/1.0.2/manifest.json",
-      "manifestSha256": "95240e75b050745ff4e51fd1cc84417bb768907a7937e8d7a9da2a8a7955289e",
+      "manifestSha256": "3bb799168a20197fc1114689ca82f909c3138671bbb8b6e89b4614404d2d3922",
       "minAppVersion": "2.0.2",
       "minCoreVersion": "2.1.10"
     },
@@ -375,7 +375,7 @@
       "version": "1.0.2",
       "description": "Film source menu, embed and media adapters",
       "manifest": "packages/r016/1.0.2/manifest.json",
-      "manifestSha256": "8a9e81642c08cb4de4f034a78a46783b9c776631856940d2c733394cc0c9cac3",
+      "manifestSha256": "bdca81bbcfab8c8072b54f179bc822549c6fb5249982268048a78534fbb36f0c",
       "minAppVersion": "2.0.2",
       "minCoreVersion": "2.1.10"
     },
@@ -386,7 +386,7 @@
       "version": "1.0.2",
       "description": "VIP and Moly media adapters",
       "manifest": "packages/r019/1.0.2/manifest.json",
-      "manifestSha256": "375bb669dacff02e76440cb4f2e3d667630246b11336902d0456340fd888107d",
+      "manifestSha256": "e8564a4d6ce73e5246d6d4a332a8f6b6679fe93a1cc4f22a8222f0b84a629fd7",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.10"
     },
@@ -397,7 +397,7 @@
       "version": "1.0.3",
       "description": "Playback source resolver",
       "manifest": "packages/r020/1.0.3/manifest.json",
-      "manifestSha256": "094957bbeb9987393433e64ee5d47341a61b70afe0458e9828d16e6c3de0e276",
+      "manifestSha256": "5d8c2ab13d81a252e2fb423db68facfcfd1258e94794f26aa1bf327206b5e539",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.15"
     },
@@ -408,7 +408,7 @@
       "version": "1.0.1",
       "description": "Playback source resolver",
       "manifest": "packages/r021/1.0.1/manifest.json",
-      "manifestSha256": "ea68331f1809b2e4e6ac69105b2db0eeadfd23a2b0e27040cc2e6820de390240",
+      "manifestSha256": "79406fef1f02593676c090879eab9249c3035a3749da67d703403c570d2e43d7",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.15"
     },
@@ -419,7 +419,7 @@
       "version": "1.0.2",
       "description": "Film and series catalog with genuine seasons",
       "manifest": "packages/p009/1.0.2/manifest.json",
-      "manifestSha256": "b8f0f2ecb58867f1661521cb737fcbd83d3fd2adcc1a6785993d48398d91a4f0",
+      "manifestSha256": "babab31833ec4613e1e0995ffaff348cb2788a5938476027c77e854d13fde919",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -430,7 +430,7 @@
       "version": "1.0.3",
       "description": "Full episode HLS resolver for P003",
       "manifest": "packages/r003/1.0.3/manifest.json",
-      "manifestSha256": "4179616d22625fc6624c0295086e26eb1b1c377d183f6cf5a101d4cba7df2b42",
+      "manifestSha256": "ea437872c1fc6e270bc78827659cc84b72de584a038e462559d08cc5af4f7878",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.24"
     },
@@ -441,7 +441,7 @@
       "version": "1.0.3",
       "description": "Series and full episode catalog adapter",
       "manifest": "packages/p003/1.0.3/manifest.json",
-      "manifestSha256": "5b4ee3cd693e880d943d41830bd33c558c925fb5bb20edab1f297bc07e27a9d0",
+      "manifestSha256": "eb22db7ef065b4edc846e5469a2d7900d53bf60c4a421e1ad04a0779e5c8870c",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.24"
     },
@@ -452,7 +452,7 @@
       "version": "1.0.3",
       "description": "Public full-episode HLS resolver for P005",
       "manifest": "packages/r005/1.0.3/manifest.json",
-      "manifestSha256": "690a46602aab9a9bc4abc3380af3c241fcbc794bc71ccfebc62c861d17b240ad",
+      "manifestSha256": "6fe4f56d7f822c2798a691c03d19fbb65e931f5e9561a0af48ddf0a667016562",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.24"
     },
@@ -463,7 +463,7 @@
       "version": "1.0.2",
       "description": "Series catalog and full episodes",
       "manifest": "packages/p005/1.0.2/manifest.json",
-      "manifestSha256": "82fe5c8611266fee04f2438f30c9006d891c677c9914601e13c219ab87fd88f1",
+      "manifestSha256": "0395e0a47b5f8a409faccd8cda30b24100c94ed63caeb23054f1365f33759631",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.24"
     },
@@ -471,10 +471,10 @@
       "id": "r004",
       "type": "resolver",
       "name": "R004",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "description": "Hotstream media resolver for P004",
-      "manifest": "packages/r004/1.0.4/manifest.json",
-      "manifestSha256": "f6c2f5bcc12acc75e49f0da27ffe8d7322dca95fd1d4848f99ac5e1218855fbe",
+      "manifest": "packages/r004/1.0.5/manifest.json",
+      "manifestSha256": "5c87a3a7ca3929ce4ce63d5fd2ac2b2bb2c24e5fc7c24c4f429549d2aa8d071e",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.15"
     },
@@ -482,10 +482,10 @@
       "id": "p004",
       "type": "site",
       "name": "P004",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "description": "Movie and series catalog adapter",
-      "manifest": "packages/p004/1.0.4/manifest.json",
-      "manifestSha256": "5d533e8f2bbdd91d74885cb4b0ad010e115bfa28c626f72734a1effe87c078c4",
+      "manifest": "packages/p004/1.0.5/manifest.json",
+      "manifestSha256": "41e1224cc52ca6f097934a5a8ec32ac45327be6a37b3c86799fc5e8f3e9d293a",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -493,10 +493,10 @@
       "id": "r022",
       "type": "resolver",
       "name": "R022",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "Public video source resolver",
-      "manifest": "packages/r022/1.0.3/manifest.json",
-      "manifestSha256": "1aed16423b14ec57b79d8b6aa3be4de7bbb4c12566c61ef30cfa718defb51e5a",
+      "manifest": "packages/r022/1.0.4/manifest.json",
+      "manifestSha256": "d94b07df7a59de31e8d779b714a6bea184cd7769ad60bf01cea8f3ad807e3153",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.23"
     },
@@ -504,10 +504,10 @@
       "id": "p022",
       "type": "site",
       "name": "P022",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "Catalog, search, seasons and episodes",
-      "manifest": "packages/p022/1.0.2/manifest.json",
-      "manifestSha256": "f7849a9c894e62946bdf817ae9e84aa15f8bddb798bbc9f6fc5dafc4f32bc3a0",
+      "manifest": "packages/p022/1.0.3/manifest.json",
+      "manifestSha256": "373bd90e127541b1e2df8b2d02e01faa5e32c68d9974dc3a6724bf1c2390f24b",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.15"
     },
@@ -515,10 +515,10 @@
       "id": "r026",
       "type": "resolver",
       "name": "R026",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "Public live HLS player data resolver for P026",
-      "manifest": "packages/r026/1.0.1/manifest.json",
-      "manifestSha256": "b5df1d250800abb09b74be5f66a982d912ca7f09ebaa1d518656a621ee699f99",
+      "manifest": "packages/r026/1.0.2/manifest.json",
+      "manifestSha256": "c0b3d494f245f46fe2177fba082427e1435718a0961cd369b9e8e330b719247f",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.24"
     },
@@ -526,10 +526,10 @@
       "id": "p026",
       "type": "site",
       "name": "P026",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "Live channel and sporting event catalog adapter",
-      "manifest": "packages/p026/1.0.1/manifest.json",
-      "manifestSha256": "31a631351a6edf29ac85db745b87b9226a993a503bec4e5abb83ba707ba36d57",
+      "manifest": "packages/p026/1.0.2/manifest.json",
+      "manifestSha256": "694b62daabb4d18ab3546615a94809fb64a97ee4e7291fa7fc7b239b2b542d91",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.24"
     },
@@ -537,10 +537,10 @@
       "id": "r301",
       "type": "resolver",
       "name": "R301 (Pilavyer)",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "FilmMakinesi / Pilavyer oynatıcı video ve altyazı çözücüsü (pilavyerplay.top izinli).",
-      "manifest": "packages/r301/1.0.2/manifest.json",
-      "manifestSha256": "11b59c5b2807cffb58ccc8e16c97d4d3f059abc65e16d635707009c5e77364eb",
+      "manifest": "packages/r301/1.0.3/manifest.json",
+      "manifestSha256": "e897f2e7682bcc31643e5972b048789bfbf25ba3bb0998d06de1a74e0df5aed8",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -548,10 +548,10 @@
       "id": "p301",
       "type": "site",
       "name": "FilmMakinesi",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "FilmMakinesi (filmakinesi.biz) film ve dizi kataloğu.",
-      "manifest": "packages/p301/1.0.0/manifest.json",
-      "manifestSha256": "e6c18b6d2a6879ebe7e8dfe57ec3017f70586b84e5594cc0114c24b0099d415a",
+      "manifest": "packages/p301/1.0.1/manifest.json",
+      "manifestSha256": "7ed3789249bb1dee2a11409f9c2f6cdc3a5206066530a920f74908e23a6c1968",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -562,7 +562,7 @@
       "version": "1.0.0",
       "description": "FilmDozu ve Vidmoly gömülü video oynatıcı çözücüsü.",
       "manifest": "packages/r302/1.0.0/manifest.json",
-      "manifestSha256": "e3009f6a8c8cbb88eb7fb1522b79e118c605b3785ee099c10fb48ac2bedb7115",
+      "manifestSha256": "7d20a87ce94b77adc5649a396d19080955845aceb24df310cd825ed92ee67419",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -573,7 +573,7 @@
       "version": "1.0.0",
       "description": "FilmDozu (filmdozu.com) HD / Türkçe Dublaj ve Altyazılı film kataloğu.",
       "manifest": "packages/p302/1.0.0/manifest.json",
-      "manifestSha256": "fc9c64855dba00d076c9c0b5ebca7acf919b611841196772ef45f55a24cf579f",
+      "manifestSha256": "06d9e092fdaa64c02c03c0837bfe48d8b5a320dc999dc49096ac85d7006e76e2",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -584,7 +584,7 @@
       "version": "1.0.2",
       "description": "ES5 resolver for DonghuaStream (Dailymotion HLS + TR subtitles & OK.ru 4K/1080p MP4).",
       "manifest": "packages/r303/1.0.2/manifest.json",
-      "manifestSha256": "581b76e0320491e0788e2457d5c8df8c16ff8db4146c18523728fced80b75ed5",
+      "manifestSha256": "2ac75aae8052fda21a02f784fccc20ceec339a480cbfccdb3157bb386f49db3e",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -595,7 +595,7 @@
       "version": "1.0.4",
       "description": "ES5 site plugin for DonghuaStream (Swallowed Star & weekly 4K donghua series).",
       "manifest": "packages/p303/1.0.4/manifest.json",
-      "manifestSha256": "3e7fbcfbed49c8d16f96b71ed40df9d25a5511507c8b8c198931a73cb71d556b",
+      "manifestSha256": "785f91149315ffad617eda4dd008b811f6d1853a6ec17822f220d91bfb2f959f",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -606,7 +606,7 @@
       "version": "1.0.0",
       "description": "Show TV HLS/MP4 video cozumleyici",
       "manifest": "packages/r101/1.0.0/manifest.json",
-      "manifestSha256": "6b0769c9d7ed0e76357a865b0b556c8fa64be6ea2a52e58ac39ed2de69d098dc",
+      "manifestSha256": "639731c15b1db61e2eb7f6a13c696695e935276d553f5458b4202126a143e167",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -617,7 +617,7 @@
       "version": "1.0.0",
       "description": "Show TV resmi dizi katalog ve bolum adaptoru",
       "manifest": "packages/p101/1.0.0/manifest.json",
-      "manifestSha256": "f8b8c5e7d4c2ffb9753bbde49975909b01051491f10391211692a1e6841a93eb",
+      "manifestSha256": "a9926c632639c3fdfcd6e06e25f2bccdb2e3ec497eafb779e683da49323495cc",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -628,7 +628,7 @@
       "version": "1.0.0",
       "description": "Kanal D HLS video cozumleyici",
       "manifest": "packages/r102/1.0.0/manifest.json",
-      "manifestSha256": "a58c253445b314dbd3ca3b539df5b46a374ac82a8feea035ffb79ce4334da6d3",
+      "manifestSha256": "bf86b5bb22e06a57f46cf8d930b45b7afd738e4c5009bb05df60777dad660330",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -636,10 +636,10 @@
       "id": "p102",
       "type": "site",
       "name": "Kanal D",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Kanal D resmi dizi katalog ve bolum adaptoru",
-      "manifest": "packages/p102/1.0.0/manifest.json",
-      "manifestSha256": "2bcf7070b2ee2dd27a65834a76893faf411c5fa27d3f06746bfd629cf4b7440c",
+      "manifest": "packages/p102/1.0.1/manifest.json",
+      "manifestSha256": "8fe3a84bde4d353a3985c788df8a7861818922c25eef048719e56f955529338b",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -650,7 +650,7 @@
       "version": "1.0.0",
       "description": "ATV MP4/HLS video cozumleyici",
       "manifest": "packages/r103/1.0.0/manifest.json",
-      "manifestSha256": "2c7d0b6f83b3d60763ff1461a3d7289dc0bfe91d2600c1fcec7ddff169a1080f",
+      "manifestSha256": "ac15d150c6a68736cec3a6ad289adc9dc2dd8283bbdd54a3389f12239e7ee272",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -661,7 +661,7 @@
       "version": "1.0.0",
       "description": "ATV resmi dizi katalog ve bolum adaptoru",
       "manifest": "packages/p103/1.0.0/manifest.json",
-      "manifestSha256": "f7ed193234076dfb286c23dc3af67d2a50764ff354eedf034de5009b117b5f6a",
+      "manifestSha256": "017f7668c4d23668c0a171081de6798c97d57761ab432d13dfcc1dd2dbc5f34b",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -672,7 +672,7 @@
       "version": "1.0.0",
       "description": "AnimeXin OK.ru HLS video cozumleyici",
       "manifest": "packages/r104/1.0.0/manifest.json",
-      "manifestSha256": "512c987228d64b5c8e15ecd14f6fc0ff8a03524eb87364bd84bc5d590bd63cb1",
+      "manifestSha256": "8743ed276eab3e319b9e5304b88b531578ae0d5a0fd60e4a099bb337cfab2a58",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -683,7 +683,7 @@
       "version": "1.0.0",
       "description": "AnimeXin Donghua/Anime katalog ve bolum adaptoru (EN/ID altyazili)",
       "manifest": "packages/p104/1.0.0/manifest.json",
-      "manifestSha256": "21c893b1b303421c72bc3ee55d34e44582b7dbed6cf5cbb7fc4f23197c9497f6",
+      "manifestSha256": "42dac8c905202552ccafea2f94ecf145a697b8042db3610f928cba97b6e2b620",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -694,7 +694,7 @@
       "version": "1.0.0",
       "description": "Dizibal Pilavyer HLS video cozumleyici",
       "manifest": "packages/r401/1.0.0/manifest.json",
-      "manifestSha256": "fe655518143f7b1a6f615d17231765da1beeb9adf3b1afb36214b29cde4622e6",
+      "manifestSha256": "10bab613aec293a33a5fcbbad0cb51f8db774c103065dd66368e6c208e63fe7e",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     },
@@ -705,7 +705,7 @@
       "version": "1.0.0",
       "description": "Dizibal film, dizi ve anime katalog adaptoru",
       "manifest": "packages/p401/1.0.0/manifest.json",
-      "manifestSha256": "136245b63aef7eb9fcec60f88d32f439abb746c5ccccf9fc0e981c553422581f",
+      "manifestSha256": "4561dbb09b0f239362b7cac0a024f81006d1279af3c0c4ed19bf52371aabac19",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
     }

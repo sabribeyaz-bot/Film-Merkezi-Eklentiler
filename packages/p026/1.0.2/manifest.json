@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "581a978d373ca54be2d2d32d2bb40f8f3cf7bc61c0774871ce6d70bddf200b5a",
+      "id": "r026",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "minCoreVersion": "2.1.24",
+  "id": "p026",
+  "name": "P026",
+  "version": "1.0.2",
+  "minAppVersion": "2.0.3",
+  "site": {
+    "id": "p026",
+    "prefix": "p026:",
+    "name": "P026",
+    "base": "https://ardaspor49.top"
+  },
+  "modules": [
+    "site.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 6056,
+      "sha256": "6ddf5e5daf55be54c778c6d15107d2bb2183210e9f79f5fe5548142f30df325b"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1082,
+      "sha256": "13c486e12375d27cc88337a2c70d75b037b1152f1615a5806f3f7656d2bc0251"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 46,
+      "sha256": "3b13367e610014bbeaaf8e1cde24e7302aa4640af29933f1b748817fcfde37c7"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "7e90ad7b88bd8d78337b2b423197784aee386802e4c00a22a462f1326f2fa4a1"
+    }
+  ]
+}

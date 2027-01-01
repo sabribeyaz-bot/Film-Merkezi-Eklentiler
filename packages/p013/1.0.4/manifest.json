@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "581a978d373ca54be2d2d32d2bb40f8f3cf7bc61c0774871ce6d70bddf200b5a",
+      "id": "r013",
+      "minVersion": "1.0.3",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "minCoreVersion": "2.1.8",
+  "id": "p013",
+  "name": "P013",
+  "version": "1.0.4",
+  "minAppVersion": "2.0.1",
+  "site": {
+    "id": "p013",
+    "prefix": "p013:",
+    "name": "P013",
+    "base": "https://filmizlebabam2.live"
+  },
+  "modules": [
+    "site.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 19038,
+      "sha256": "869bf3ba7af170d5594b1b5f14cc0888e5e8ecacd00f2a01e1094c4f063ca37e"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 51,
+      "sha256": "0c25c9426fd75f01347e1669a6d1b9ef3c5aad684e1ebb0ac6d4dd91c2760e66"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "6187fe5d495e00619855a3f0b77c1ae064a0ee11a32b56715d85285bcbfec78e"
+    }
+  ]
+}
