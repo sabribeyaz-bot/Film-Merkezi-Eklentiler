@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "581a978d373ca54be2d2d32d2bb40f8f3cf7bc61c0774871ce6d70bddf200b5a",
+      "id": "r020",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "minCoreVersion": "2.1.10",
+  "id": "p020",
+  "name": "P020",
+  "version": "1.0.2",
+  "minAppVersion": "2.0.1",
+  "site": {
+    "id": "p020",
+    "name": "P020",
+    "prefix": "p020:",
+    "base": "https://www.canlidizi14.org"
+  },
+  "modules": [
+    "site.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 8472,
+      "sha256": "1978db78c7223e595eaf7471dede204e0c16cc92ddce79edb119eef3d3081ffb"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 51,
+      "sha256": "52542b580397310b3081cf2adc934003091a00811af376057923a8251bde27b0"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "5a5175757d366d1d0cc886c6d684816bc7a86fa2934c89c028cc4fc64551a458"
+    }
+  ]
+}
