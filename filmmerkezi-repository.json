@@ -3,7 +3,7 @@
   "id": "film-merkezi-eklentiler",
   "name": "sabribeyaz-bot",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAv5yICNXSla8Xs2rNrUECoZVOkLQd8hQIHxXojsaUXnSv1SPE4yqybJnEIMLIAN+fzW2YSLVFb21MFHKdJRSGaaea1FqNknarNMhu7iyE6LwfMOLKUzcutjLzwp6EmLbsr8qerqEnotH/ZDoj5trK+OjUB1TeI+wN78h3jB0TkQrG+DW9OQVUieOrRku9OGA8vDJ98HIlXRxkT1DpndSP01aqZ2rmrsqAlWKTCD6cW1fQ5GaRZpeg4609K+2DzrO9t0avD6iyw850GOW9H6utsIYo/gvzH9zSDuH02RJuon1GY/HI89Tqn/+TDYUNqBDZJ3229DN3JoW1kQ5PHv96zQIDAQAB",
-  "revision": 231,
+  "revision": 232,
   "plugins": [
     {
       "id": "p006",
@@ -152,10 +152,10 @@
       "id": "p020",
       "type": "site",
       "name": "P020",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Catalog, search and episode lists",
-      "manifest": "packages/p020/1.0.0/manifest.json",
-      "manifestSha256": "17d1ec96b401a172e7dd9df6ed0cad3091c642021887aa998f2cd34f60f65452",
+      "manifest": "packages/p020/1.0.1/manifest.json",
+      "manifestSha256": "4b20fa8a4ef71abd5043bf0ff911335b16706ccf0a2e4a7be639189132614141",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.10"
     },
@@ -493,10 +493,10 @@
       "id": "r022",
       "type": "resolver",
       "name": "R022",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "description": "Public video source resolver",
-      "manifest": "packages/r022/1.0.4/manifest.json",
-      "manifestSha256": "d94b07df7a59de31e8d779b714a6bea184cd7769ad60bf01cea8f3ad807e3153",
+      "manifest": "packages/r022/1.0.5/manifest.json",
+      "manifestSha256": "e54f603abb2496d2134b47b6a6f86f72b1d068b7b01422a61e5ed4284e287536",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.23"
     },
